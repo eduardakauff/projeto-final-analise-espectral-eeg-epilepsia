@@ -1,0 +1,7 @@
+Métrica,SVM,Random Forest
+Sensibilidade,1.00 (1.00 ± 0.00),0.90 (0.90 ± 0.22)
+Especificidade,0.80 (0.80 ± 0.27),1.00 (1.00 ± 0.00)
+Precisão,0.83 (0.87 ± 0.18),1.00 (1.00 ± 0.00)
+F1-score,0.91 (0.92 ± 0.11),0.95 (0.93 ± 0.15)
+Acurácia balanceada,0.90 (0.90 ± 0.14),0.95 (0.95 ± 0.11)
+Matriz de confusão (VP / FN / VN / FP),10 / 0 / 8 / 2,9 / 1 / 10 / 0
