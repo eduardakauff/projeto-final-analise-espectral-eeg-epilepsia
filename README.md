@@ -21,7 +21,6 @@ Estrutura do repositório:
 
 -resultados/: gráficos, tabelas e resultados dos experimentos.
 
--scripts
 
 Base de dados:
 
